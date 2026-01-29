@@ -1,0 +1,29 @@
+body {
+  background: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.sprite {
+  width: 200px;     /* ancho de UN frame */
+  height: 550px;    /* alto completo del personaje */
+
+  background-image: url("image.png");
+  background-repeat: no-repeat;
+  background-position: 0 0;
+
+  image-rendering: pixelated; /* se ve nítido en pixel art */
+
+  animation: caminar 1s steps(6) infinite;
+}
+
+@keyframes caminar {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: -768px 0; /* 128 × 6 */
+  }
+}
